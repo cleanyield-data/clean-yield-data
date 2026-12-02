@@ -1,8 +1,8 @@
 {
-  "week": "2026-W47",
-  "snapshot": "2026-11-24",
+  "week": "2026-W48",
+  "snapshot": "2026-12-02",
   "panel": 359,
-  "ok": 355,
+  "ok": 354,
   "failed": [
     {
       "company": "ClassPass",
@@ -27,8 +27,14 @@
       "ats": "greenhouse",
       "token": "truelayer",
       "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/truelayer/jobs?content=true&pay_transparency=true"
+    },
+    {
+      "company": "Udemy",
+      "ats": "greenhouse",
+      "token": "udemy",
+      "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true&pay_transparency=true"
     }
   ],
   "hasBaseline": true,
-  "openJobs": 35575
+  "openJobs": 35727
 }
