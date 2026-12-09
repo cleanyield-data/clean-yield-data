@@ -1,14 +1,38 @@
 {
-  "week": "2026-W48",
-  "snapshot": "2026-12-02",
+  "week": "2026-W49",
+  "snapshot": "2026-12-09",
   "panel": 359,
-  "ok": 354,
+  "ok": 350,
   "failed": [
+    {
+      "company": "Abnormal Security",
+      "ats": "greenhouse",
+      "token": "abnormalsecurity",
+      "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true&pay_transparency=true"
+    },
+    {
+      "company": "Apollo.io",
+      "ats": "greenhouse",
+      "token": "apolloio",
+      "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/apolloio/jobs?content=true&pay_transparency=true"
+    },
     {
       "company": "ClassPass",
       "ats": "greenhouse",
       "token": "classpass",
       "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/classpass/jobs?content=true&pay_transparency=true"
+    },
+    {
+      "company": "Cribl",
+      "ats": "greenhouse",
+      "token": "cribl",
+      "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/cribl/jobs?content=true&pay_transparency=true"
+    },
+    {
+      "company": "GetYourGuide",
+      "ats": "greenhouse",
+      "token": "getyourguide",
+      "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true&pay_transparency=true"
     },
     {
       "company": "Mindbody",
@@ -36,5 +60,5 @@
     }
   ],
   "hasBaseline": true,
-  "openJobs": 35727
+  "openJobs": 35382
 }
