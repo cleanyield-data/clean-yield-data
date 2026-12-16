@@ -1,8 +1,8 @@
 {
-  "week": "2026-W49",
-  "snapshot": "2026-12-09",
+  "week": "2026-W50",
+  "snapshot": "2026-12-16",
   "panel": 359,
-  "ok": 350,
+  "ok": 349,
   "failed": [
     {
       "company": "Abnormal Security",
@@ -57,8 +57,14 @@
       "ats": "greenhouse",
       "token": "udemy",
       "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/udemy/jobs?content=true&pay_transparency=true"
+    },
+    {
+      "company": "Zus Health",
+      "ats": "lever",
+      "token": "zushealth",
+      "error": "HTTP 404 for https://api.lever.co/v0/postings/zushealth?mode=json"
     }
   ],
   "hasBaseline": true,
-  "openJobs": 35382
+  "openJobs": 35253
 }
