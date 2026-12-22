@@ -2481,3 +2481,351 @@ week,company,ats,open_jobs,new_jobs,closed_jobs,remote_share,with_salary_share,m
 2026-W50,Zopa,lever,31,4,7,0.0645,0,,Engineering;Auto;Collections & Recoveries,1
 2026-W50,Zscaler,greenhouse,350,45,54,0.32,0.4514,184500,Zero Trust Exchange;APJ Field Sales;EMEA Field Sales,23
 2026-W50,Zuora,greenhouse,47,7,4,0.1489,0.5532,206000,Engineering & TechOps;Customer Success;Marketing,8
+2026-W51,15Five,lever,5,0,0,1,1,136000,Revenue Organization;R&D,1
+2026-W51,Adyen,greenhouse,200,19,49,0,0.01,,Development;Account Management;Compliance,15
+2026-W51,Affirm,greenhouse,211,20,29,0.9573,0,,Infrastructure Platform Eng;Checkout;Financial Platforms - Engineering,5
+2026-W51,Agoda,greenhouse,298,24,35,0,0,,Supply;Customer Experience Group (CEG);Information Technology,13
+2026-W51,Airbnb,greenhouse,196,43,19,0.5714,0.801,143500,Engineering;Geos;Business Operations,23
+2026-W51,Airtable,greenhouse,11,1,1,0.5455,0.4545,245600,Sales;Customer Success & Services;Marketing,2
+2026-W51,Algolia,greenhouse,20,4,7,0.35,1,155250,R&D;Direct Sales;Marketing,5
+2026-W51,Alloy,greenhouse,29,1,3,0.2414,0,,Sales;Technical Solutions;Engineering,2
+2026-W51,Amperity,greenhouse,14,2,0,0.2857,0,,Engineering;Sales;Customer Success,2
+2026-W51,Amwell,greenhouse,0,0,1,,,,,0
+2026-W51,Anchorage Digital,lever,10,0,0,1,0,,Global Markets;Finance;Global Operations,3
+2026-W51,Anduril,greenhouse,2645,244,211,0.0076,0.924,171500,Manufacturing : Manufacturing Engineering : Manufacturing Engineering;Hardware Operations : Supply Chain : Product Sourcing Engineering;People : Talent Acquisition,10
+2026-W51,Anthropic,greenhouse,732,59,47,0.0943,0.877,333750,Sales;Applied AI;AI Research & Engineering,14
+2026-W51,AppLovin,greenhouse,34,4,4,0.0294,0.5882,417560000,Platform Engineering;Business Development - Consumer;Business Development - Gaming,6
+2026-W51,AppsFlyer,greenhouse,44,1,6,0,0,,R&D;Sales;Product,10
+2026-W51,Arize AI,greenhouse,16,1,0,0.875,0,,Engineering;Sales;Applied AI,1
+2026-W51,Articulate,lever,1,0,0,1,1,,Tax,1
+2026-W51,Asana,greenhouse,114,6,12,0.0351,0,,Product Engineering;Foundations Engineering;Product Management,11
+2026-W51,AssemblyAI,greenhouse,21,5,2,0,0,,Sales;Customer Experience;Research,3
+2026-W51,Astranis,greenhouse,141,5,25,0.0071,1,132500,Software Internships;Production & Manufacturing Internships;Mechanical Engineering Internships,1
+2026-W51,Attentive,greenhouse,36,6,4,0,0,,Engineering;Product;Customer Success,3
+2026-W51,Backblaze,greenhouse,34,3,2,1,0,,Customer Support;Engineering;Sales,5
+2026-W51,Bandwidth,greenhouse,39,3,4,0,0.0513,,Internship;Sales;Software Delivery,3
+2026-W51,Bazaarvoice,lever,19,7,1,0.3158,0.6842,87500,Global Revenue;Moderation/Authenticity;Engineering,8
+2026-W51,Betterment,greenhouse,16,0,3,0,0,,Engineering;Investing & Capital Markets;Marketing,1
+2026-W51,Bill.com,greenhouse,41,6,6,0,1,40781000,Engineering;Revenue;Finance,1
+2026-W51,Bird,greenhouse,1,0,0,1,0,,CL: Field Operations,1
+2026-W51,BlaBlaCar,lever,9,1,1,0,0,,General Administration;Marketing;Communication,4
+2026-W51,Blend,greenhouse,7,0,2,0,0,,Engineering- Blend Labs;Deployment Leads- Blend Labs;Finance- Blend Labs,1
+2026-W51,Block,greenhouse,174,18,18,0,0.4713,237450,20213 S&M - Sales - Square Outside;20249 S&M - Sales - Square Field Sales;10414 Engineering - Fintech Platform,7
+2026-W51,Bombas,greenhouse,7,3,3,0,0,,Sourcing;Accounting;Customer Insights,1
+2026-W51,Box,greenhouse,132,27,25,0.0152,0.6288,180000,Sales Engineering;Marketing;Box Consulting,8
+2026-W51,Branch,greenhouse,9,1,4,1,0,,Product;Legal;Risk Analytics,1
+2026-W51,Braze,greenhouse,388,28,43,0.0206,0,,Sales;Customer Experience;Engineering,14
+2026-W51,Brex,greenhouse,282,19,10,0,0,,Sales;Engineering;People,3
+2026-W51,Cabify,greenhouse,24,3,7,0,0,,Customer Experience & Operations;B2B;Cabify Logistics,3
+2026-W51,Calendly,greenhouse,2,0,0,1,1,,Product;Security,1
+2026-W51,Calm,greenhouse,2,2,1,1,0,,Data,1
+2026-W51,Canvas Medical,lever,6,0,0,0.8333,1,167500,Engineering;Revenue,1
+2026-W51,CarGurus,greenhouse,43,0,6,0,0.9535,112500,Sales & Revenue;Engineering & Technology;Marketing & Content,3
+2026-W51,Carta,greenhouse,63,4,3,0.0159,0,,Carta Law Contracts;Carta Law Compliance;Account Executive,6
+2026-W51,Cato Networks,greenhouse,114,11,13,0,0,,Engineering - SSE;Sales Engineer EMEA;Engineering - AI Security,15
+2026-W51,Celonis,greenhouse,251,23,19,0.0876,0.1873,178000,Value Engineering;Services;Sales,15
+2026-W51,Chainguard,greenhouse,90,7,12,1,0.3444,170500,Sales Engineering;Customer Success Management;International Sales,12
+2026-W51,Checkr,greenhouse,32,7,7,0.125,1,198500,Sales;Marketing;Engineering,1
+2026-W51,Chime,greenhouse,77,10,9,0.026,1,193000,Finance;Data Analytics;Platform Engineering,1
+2026-W51,ChowNow,lever,5,0,0,1,0,,Finance;Marketing;Partnerships,1
+2026-W51,CircleCI,greenhouse,18,1,1,0.7222,0.9444,144750,Engineering;Engineering - Product Experience;Sales,5
+2026-W51,Clara,greenhouse,116,1,10,0,0,,Sales/ GTM;Engineering/ Builders;Marketing/ GTM,13
+2026-W51,CLEAR,greenhouse,64,11,7,0.0156,0,,Sales and Business Development;Engineering;Aviation,1
+2026-W51,Cleo,greenhouse,11,1,1,0.8182,0,,Marketing;Industry and Ecosystem;Sales,1
+2026-W51,Cloudbeds,greenhouse,59,11,2,0,0,,Onboarding;Customer Support;Regional - Mid-Market,18
+2026-W51,Cloudflare,greenhouse,558,43,39,0.0036,0,,Field Sales;Solution Engineering;Engineering,23
+2026-W51,Cloudinary,lever,17,5,2,0.1176,0.1765,,Go-To-Market (GTM);CTO;Strategy & Operations,4
+2026-W51,Clover Health,greenhouse,51,2,2,0.6275,0.902,164050,Clover Home Care;Engineering;Clover R&D,2
+2026-W51,Coalition,greenhouse,34,7,6,0,0,,Engineering;Claims;Marketing,6
+2026-W51,Cockroach Labs,greenhouse,7,0,0,0.1429,0.7143,47697000,Engineering;Sales;Applications (General),2
+2026-W51,Coinbase,greenhouse,221,13,17,0.8778,0.9548,181023,Customer Experience;Engineering - Backend;Product,13
+2026-W51,Collective Health,greenhouse,6,1,1,0.1667,1,133119,Customer Experience;Engineering;Finance,1
+2026-W51,Collibra,greenhouse,21,3,2,0.4762,0,,Sales;Customer Solutions and Services;Engineering,7
+2026-W51,commercetools,greenhouse,17,3,3,0.0588,0.4706,149500,Customer;Sales;Marketing,5
+2026-W51,Commvault,greenhouse,56,7,12,0,0.4821,139325,Field Sales Rep - Front Line;Clumio - R&D;Field SE - Front-Line,11
+2026-W51,ComplyAdvantage,greenhouse,21,2,5,0,0,,Commercial;Marketing;Finance,6
+2026-W51,Consensys,greenhouse,9,1,1,1,0.7778,160000,Product;Marketing;Corporate,1
+2026-W51,Contentful,greenhouse,16,0,31,0,0,,Sales;Engineering,5
+2026-W51,Contentsquare,lever,18,0,3,0.3889,0.2222,,Sales;ISD;Customer Success,8
+2026-W51,Contentstack,greenhouse,14,1,1,0.4286,0,,Product Development Engineering;Product Development;Customer Success North America,3
+2026-W51,CoreWeave,greenhouse,334,32,29,0.015,0,,Technology;Finance;Data Center - COR,3
+2026-W51,Coursera,greenhouse,0,0,32,,,,,0
+2026-W51,CRED,lever,15,8,1,0,0,,Prefr;corporate and business strategy;business,1
+2026-W51,Culture Amp,greenhouse,21,5,3,0,0.5238,140500,CSSX;Marketing;CX - People Science,4
+2026-W51,Current,greenhouse,3,0,0,1,0,,Growth;Operations;Strategy,0
+2026-W51,Customer.io,greenhouse,13,3,7,1,0,,Sales;Account Management;Business Operations,1
+2026-W51,Databricks,greenhouse,731,29,80,0.0971,0.4966,213750,Field Engineering - Other;Professional Services Operations;Engineering - Pipeline,27
+2026-W51,Datadog,greenhouse,394,30,39,0.1878,0.5051,144500,Enterprise Sales;Enterprise Sales Engineering;Dev Eng,27
+2026-W51,Dataiku,greenhouse,32,4,5,0.3438,0.5313,166500,Account Executives;Sales Engineering;Enterprise Data & Analytics,5
+2026-W51,Deliveroo,greenhouse,180,22,29,0,0.0667,42852,Engineering (Ads);Commercial UAE;SMB Hub,7
+2026-W51,Descript,greenhouse,13,0,0,0.7692,0,,Marketing;Engineering;Sales & Business Development,1
+2026-W51,Despegar,lever,98,5,5,0.0306,0.0408,,Commercial;Global Partners;IT & UX,10
+2026-W51,Dialpad,greenhouse,16,2,5,0.0625,0.1875,,530 - MidMarket Sales;140 - Customer Success;535 - SMB Sales,4
+2026-W51,Discord,greenhouse,24,1,3,0.125,1,247500,Developers;Product Design;Advertising Solutions,1
+2026-W51,Domino Data Lab,greenhouse,12,0,1,0.75,0.75,197500,Engineering;Solutions Engineering;IT & Secruity,4
+2026-W51,DoorDash,greenhouse,392,60,64,0.0969,0.9413,323232000,112 Order Fulfillment;311 Autonomy;631 Autonomy Operations,2
+2026-W51,Doximity,greenhouse,14,1,1,0.7143,0,,Sales & Client Success;Engineering;Data,1
+2026-W51,Dremio,greenhouse,9,0,0,0.6667,0,,Engineering;Product;Professional Services,3
+2026-W51,Dropbox,greenhouse,80,7,8,1,0.85,167882,CorpEng (Sub Team);Security (Sub Team);Agent Cloud (Sub Team),7
+2026-W51,Druva,greenhouse,18,2,3,0.0556,0,,Accounting;Foundation Technology;FP&A,4
+2026-W51,Duolingo,greenhouse,61,3,2,0.0328,0.9836,197525,Software Engineering;Marketing and Communications;Product Management,6
+2026-W51,EarnIn,greenhouse,33,8,3,0.1212,0,,Engineering;General & Administrative;Product,4
+2026-W51,EBANX,greenhouse,51,8,3,0.0588,0,,"Product;Legal, Tax, Regulatory & Corporate Affairs;Operations",11
+2026-W51,Elastic,greenhouse,318,49,33,0,0.7421,123150,Platform - Elasticsearch;Security - Cross Team;Obs - Application Observability,30
+2026-W51,Elation Health,greenhouse,9,0,6,1,0,,Customer Success;Application Engineering;Customer Operations,2
+2026-W51,Entrata,lever,34,5,3,0.2647,0.5588,120000,Research and Development;Customer Operations;Revenue Platform,2
+2026-W51,Epic Games,greenhouse,105,8,8,0,0.419,225709,Engineering Specialist;Engineering Generalist;Art,4
+2026-W51,Ethos,greenhouse,2,0,0,1,0,,Customer Success,0
+2026-W51,Everlywell,lever,14,1,2,0.8571,0.0714,,Remote Care Services;Enterprise;Laboratory & Science,1
+2026-W51,Faire,greenhouse,67,5,8,0,0,,Algorithms & Data;Security;Engineering,3
+2026-W51,Farfetch,lever,49,10,6,0.0204,0,,Farfetch - Creative Operations;Farfetch - Operations;Farfetch - Technology,6
+2026-W51,Fastly,greenhouse,49,7,11,0.2857,0,,Accounting;Product Management;CFO,6
+2026-W51,Figma,greenhouse,152,8,9,0,0.6579,58695000,Sales;Engineering;Marketing,11
+2026-W51,Figure,greenhouse,25,2,6,0.64,0,,Customer Operations;Customer Support Center;Data Engineering,1
+2026-W51,Fintual,lever,4,0,2,0,0,,Producto;Proyecto AFP,1
+2026-W51,Fireblocks,greenhouse,38,1,2,0,0,,Sales;Marketing;Customer Operations,12
+2026-W51,Fivetran,greenhouse,174,32,26,0.2184,0.8621,186308,Sales Department;Engineering Department;Marketing Department,8
+2026-W51,Flatiron Health,greenhouse,38,24,0,0.0789,0,,Engineering;Business Development and Sales;Medical and Clinical,4
+2026-W51,Flexport,greenhouse,227,22,22,0.0176,0.4053,115315,Sales;Global Operations;Fulfillment,26
+2026-W51,Flix,greenhouse,174,19,25,0,0,,FlixTrain Office;IT & Engineering;Operations,15
+2026-W51,Formation Bio,greenhouse,0,0,0,,,,,0
+2026-W51,Formlabs,greenhouse,301,44,24,0,0.7176,146250,Global Services;Hardware Engineering;Global Sales,10
+2026-W51,Forter,greenhouse,21,0,1,0.1429,0,,Enterprise Sales;Business Development;Customer Success,5
+2026-W51,FourKites,greenhouse,13,2,0,0.7692,0,,"Product, North America;Customer Success, North America;Operations, North America",2
+2026-W51,Freenome,greenhouse,29,4,0,0.6552,0,,Engineering;Computational Science;Sales,1
+2026-W51,Fundrise,lever,1,0,0,1,1,,Real Estate,1
+2026-W51,Galileo,greenhouse,14,0,2,0.7857,0,,Clinical;BD/Sales;People,1
+2026-W51,Garner Health,greenhouse,52,4,5,0.4038,0,,Engineering;Revenue;Research,1
+2026-W51,Gemini,greenhouse,5,0,0,0.8,0,,Risk Engineering;Platform Security,1
+2026-W51,Generate Biomedicines,greenhouse,13,2,3,0.0769,0.9231,187000,Technology;Preclinical Discovery;Clinical Development,1
+2026-W51,Ghost,greenhouse,4,0,0,0,0,,Sales;Finance,1
+2026-W51,Ginkgo Bioworks,greenhouse,16,0,0,0.0625,0,,Automation Software;Datapoints Small Molecule Developability;RAC Users,1
+2026-W51,GitLab,greenhouse,232,39,42,0.9483,0.3879,155300,SA;AMER - Enterprise;Talent Acquisition,22
+2026-W51,Glossier,greenhouse,9,2,2,0.1111,0,,Retail (Stores);Supply Chain;Business,1
+2026-W51,GOAT,greenhouse,10,1,1,0.3,0.5,93260,Operations;Marcom;People,1
+2026-W51,GoCardless,greenhouse,28,3,2,0,0,,Product Development;Risk;Sales,4
+2026-W51,GoDaddy,greenhouse,19,6,10,0,0.4737,45435000,IT Ops;Engineering;Sales,5
+2026-W51,Gong,greenhouse,62,2,7,0.129,0,,New Business;Engineering;Sales Engineering,6
+2026-W51,Gopuff,lever,755,4,9,0.0013,0.0013,,BevMo!;Field Operations;Starbucks,3
+2026-W51,Grafana Labs,greenhouse,102,16,34,1,0,,Product;Sales (North & South America);R&D : Databases,12
+2026-W51,Graphcore,greenhouse,135,15,8,0,0,,PTD;Software Ops;Verification,5
+2026-W51,Greenhouse,greenhouse,21,8,5,0.4286,0,,Engineering;Account Executive;Account Management,5
+2026-W51,Groupon,greenhouse,22,4,6,0.0909,0,,Sales;Commercial;Marketing,6
+2026-W51,Groww,greenhouse,8,2,3,0,0,,Internal Controls;Private Wealth;Business,1
+2026-W51,Guild,greenhouse,2,0,1,0,0,,Commercial;Marketing,1
+2026-W51,Gusto,greenhouse,83,16,22,0.1687,0,,Sales;Engineering;Customer Experience,1
+2026-W51,Harry's,greenhouse,12,1,5,0,0,,Growth Marketing;Digital Product;People,2
+2026-W51,Healthie,greenhouse,11,0,0,0.4545,0,,Engineering;Customer Support;Product Design,1
+2026-W51,HelloFresh,greenhouse,331,40,56,0,0.4411,62999,Supply Chain Management & Operations;Food Safety and Quality;Production - Hourly,13
+2026-W51,Hermeus,lever,80,2,2,0,0.9875,116025,Engineering;Internships;Manufacturing,1
+2026-W51,HiddenLayer,greenhouse,20,0,0,0.85,0,,Sales;Engineering;Product Management,3
+2026-W51,Highnote,greenhouse,8,0,1,0.125,0,,Software Engineering;Infrastructure;Finance,1
+2026-W51,Honeycomb,greenhouse,13,0,4,1,1,184199,Sales;Customer Success;Data,4
+2026-W51,Honor,greenhouse,13,1,0,0.7692,0.5385,205200,Engineering;Owned & Operated;Sales & Business Development,1
+2026-W51,Hootsuite,greenhouse,21,3,1,0,0.1905,,Customer Support;Development;Enterprise Sales,6
+2026-W51,Houzz,lever,10,2,0,0.8,0,,Engineering;Product;Sales Support,3
+2026-W51,HubSpot,greenhouse,33,7,10,0.1212,0.697,216000,Finance;Sales;Engineering,10
+2026-W51,Hudl,greenhouse,55,23,3,0.0909,0.9455,84500,Elite Sales;Competitive Sales;Product,8
+2026-W51,Huntress,greenhouse,46,9,14,0.1087,0,,Account Management;Adversary Tactics;Community,4
+2026-W51,Imbue,greenhouse,3,0,0,0,0,,Marketing;Product,1
+2026-W51,Imply,greenhouse,2,0,0,0,0,,Applications;Sales Account Executive,1
+2026-W51,Included Health,lever,23,0,6,1,0.0435,,Clinical Strategy and Services;Behavioral Health;Clinical & Behavioral Health,1
+2026-W51,Inflection AI,greenhouse,4,0,0,0,0,,Engineering,1
+2026-W51,Instacart,greenhouse,73,10,44,1,0.9863,147011,Retail Business Development;Software Engineering;Machine Learning,3
+2026-W51,Instawork,greenhouse,51,4,1,0,0,,Robotics;Engineering;Sales,2
+2026-W51,Intercom,greenhouse,159,13,5,0.0314,0,,Customer Success & Solutions;Sales;Engineering,5
+2026-W51,IonQ,greenhouse,120,12,12,0.125,0.5833,166500,Compute - Engineering;Capella;Quantum Platform - Network & Security,8
+2026-W51,Isomorphic Labs,greenhouse,39,2,1,0,0,,DDMR;Tech;ML Research,2
+2026-W51,Jam City,lever,8,1,0,0,0.25,,People;Art;General Resume Submissions,2
+2026-W51,JetBrains,greenhouse,6,0,1,0.5,0.1667,,Air Platform Core Foundation IAM;Business Systems;Data Privacy,4
+2026-W51,JFrog,greenhouse,85,5,7,0.0941,0,,Marketing;Sales;Customer Success,10
+2026-W51,Jobandtalent,lever,29,1,2,0.3103,0.1379,,Revenue;Finance;Tech,4
+2026-W51,Jumia,greenhouse,25,3,3,0,0,,Marketing;Commercial;Supply Chain,8
+2026-W51,Jumio,greenhouse,13,0,1,1,0,,Machine Learning;112 - Tech Support;Engineering,5
+2026-W51,JumpCloud,lever,30,0,5,1,0,,Engineering;Sales;Customer Success,5
+2026-W51,Justworks,greenhouse,91,6,7,0.1319,0,,Engineering;Sales;Customer Success,3
+2026-W51,Kabam,lever,28,4,0,0,0.5714,92969,2027 Contractor Opportunities;Game Engineering;Publishing,2
+2026-W51,Kavak,lever,4,2,0,0,0,,Engineering;Kuna,2
+2026-W51,Khan Academy,greenhouse,5,0,0,1,0,,Khan Kids;Content;Engineering,1
+2026-W51,Klaviyo,greenhouse,111,11,28,0,0.9459,175000,Engineering;Sales;Marketing,8
+2026-W51,Kodiak Robotics,greenhouse,49,11,6,0.0204,0.5714,190000,Engineering;Integration;Operations,1
+2026-W51,Komodo Health,greenhouse,22,6,1,0.0455,0.7273,49140000,Data Products;Engineering;Mavens - Delivery,4
+2026-W51,Labelbox,greenhouse,14,0,1,0.2143,0.8571,185000,Post-training data;Engineering;Marketing,2
+2026-W51,Lattice,greenhouse,10,3,0,0.9,0,,Revenue;People & Enterprise Systems;Finance,3
+2026-W51,LaunchDarkly,greenhouse,29,2,4,0.5517,0,,Sales;Finance;Partnerships,5
+2026-W51,Liftoff,greenhouse,32,6,3,0.6563,0,,Core Ops;Engineering;Revenue,5
+2026-W51,Lightmatter,greenhouse,80,0,5,0,0.975,171050,Photonics & Silicon Engineering;Internships;Product Engineering,3
+2026-W51,Lithic,greenhouse,12,0,0,0.75,0,,Engineering;Risk & Compliance;Finance,1
+2026-W51,Loadsmart,lever,20,4,1,0.45,0.55,129500,Sales;Engineering;Marketing,5
+2026-W51,Lucid Motors,greenhouse,616,73,63,0,0.3312,112813,"Field Service;Field Sales and Delivery;Powertrain Manufacturing, Manufacturing",7
+2026-W51,Lucid Software,greenhouse,16,2,4,0.0625,0,,Sales;Customer Experience;IT & Security,3
+2026-W51,Luma Health,greenhouse,1,0,0,1,0,,Customer Success,1
+2026-W51,Lyft,greenhouse,158,28,17,0.0063,0,,Early Talent;All Talent Team Access;AV & Fleet Operations,9
+2026-W51,Lyra Health,lever,422,30,7,0.3934,0.2062,85000,Provider Network Development;Clinical Ops;LCA,19
+2026-W51,Match Group,lever,67,2,9,0,0.6567,143750,Tinder;Match Group;Hinge,9
+2026-W51,Maven Clinic,greenhouse,31,3,4,0.8387,0,,Core Engineering;Finance;Product Management,1
+2026-W51,Medium,greenhouse,0,0,0,,,,,0
+2026-W51,Meesho,lever,62,4,5,0,0,,"Tech;Finance, Legal & PR;Fulfilment & Experience",1
+2026-W51,Mercury,greenhouse,58,3,8,0.8966,1,208750,Engineering;Sales & Partnerships;Data,1
+2026-W51,Metabase,lever,21,0,0,1,0.0476,,Engineering;Marketing and Growth;Sales,2
+2026-W51,MinIO,greenhouse,40,3,2,0.875,0,,Sales - Global Enterprise;Sales - Commercial;Sales - Field Architects,12
+2026-W51,Mirakl,greenhouse,23,5,4,0.0435,0.0435,,G&A;Sales;Marketing,5
+2026-W51,Misfits Market,greenhouse,40,2,5,0,0,,Operations;Distribution;Safety,1
+2026-W51,Mixpanel,greenhouse,37,1,2,0.0811,0.5946,197250,Revenue;Marketing;Engineering,6
+2026-W51,Modern Health,greenhouse,5,0,1,1,0.6,,Client Management;Engineering;Marketing,1
+2026-W51,MongoDB,greenhouse,445,35,40,0,0.3933,8190000,"Sales Growth EMEA;Solutions Architecture, APAC;Sales Development",23
+2026-W51,Monzo,greenhouse,64,21,17,0.7031,0,,Engineering;Customer Operations;Risk & Compliance,3
+2026-W51,Motive,greenhouse,5,0,1,0,0,,Account;Brand Experience;Creative,1
+2026-W51,Mozilla,greenhouse,144,9,26,1,0.8125,87219,Firefox;Core Services;New Products,11
+2026-W51,N26,greenhouse,21,3,8,0,0,,Risk;Complaints Management;Group Internal Audit,2
+2026-W51,Natera,greenhouse,208,29,21,0.2692,0.7548,180000,Molecular Biology Informatics & Statistics;Oncology Sales;Bio Development,2
+2026-W51,Navan,greenhouse,230,19,9,0.0913,0.4261,170625,Sales;Account Management/Customer Success;Global Operations and Service (GOS),10
+2026-W51,Neo4j,greenhouse,55,4,7,0.3091,0.2909,280000,Direct Field Sales;Sales Engineering;Engineering,9
+2026-W51,Neon,lever,6,0,1,1,0,,Banco de Talentos;Credit & Data;Technology,1
+2026-W51,Netlify,greenhouse,2,0,2,1,0,,G&A;R&D,0
+2026-W51,Netskope,greenhouse,131,8,13,0,0.4809,228750,Sales Representative;Sales Engineering;Information Technology,27
+2026-W51,New Relic,greenhouse,39,5,9,0.4359,0.3333,47320000,Enterprise;Technical Solution Sales;Finance,8
+2026-W51,Nextdoor,greenhouse,29,6,3,0.3448,0,,Engineering;Sales;Marketing,1
+2026-W51,NextRoll,greenhouse,5,1,0,1,0,,New Business Sales;AdRoll - New Business Sales;Executive,1
+2026-W51,Nomi Health,lever,5,0,0,0.6,0,,G&A;Nomi Network;R & D,1
+2026-W51,Nuro,greenhouse,95,6,2,0,0,,Autonomy;Fleet Infrastructure;AI Platform,1
+2026-W51,OfferUp,greenhouse,6,0,0,0.3333,0,,Engineering;Sales,2
+2026-W51,Okta,greenhouse,328,30,46,0.064,0.6037,178520,SW Eng - Applications;SW Eng - Infrastructure;SW Eng - Core Identity,14
+2026-W51,Olo,lever,11,1,1,1,0,,Engineering;Customer Experience;Product + Design,2
+2026-W51,Omada Health,greenhouse,28,2,1,1,0,,"Employer Sales;Alliance Delivery;AI, Data Infrastructure & Engineering",1
+2026-W51,One Medical,greenhouse,291,68,74,0,0,,Clinical;Allied Health;Patient Operations,1
+2026-W51,OpenTable,greenhouse,71,4,19,0.1408,0,,International RSS;Major Markets;Legal - OT,7
+2026-W51,Oportun,greenhouse,42,4,4,0.381,0,,Business Operations;Data Science and Analytics;Finance & Accounting,3
+2026-W51,Oscar Health,greenhouse,161,20,24,0.205,0,,Product & Design;Insurance Operations;Member Programs,1
+2026-W51,Otter.ai,greenhouse,16,2,0,0.0625,0,,Engineering;Frontend;Marketing,1
+2026-W51,Oura,greenhouse,98,11,14,0.3061,0,,Supply Chain;Hardware;IT,3
+2026-W51,Outreach,lever,14,1,2,0.6429,0.7143,177500,Sales;Accounting;Engineering,2
+2026-W51,Pacaso,greenhouse,5,0,0,0.6,0,,Operations;Legal;Revenue,2
+2026-W51,Pagaya,greenhouse,11,1,0,0,0.7273,172500,Commercial;Marketing;Risk,1
+2026-W51,PagerDuty,greenhouse,44,4,12,0.1818,0,,Sales;Customer Success;Finance,5
+2026-W51,Palantir Technologies,lever,315,6,2,0,0,,Dev;Delta;Echo,11
+2026-W51,PandaDoc,greenhouse,0,0,14,,,,,0
+2026-W51,Parsley Health,greenhouse,7,1,1,1,0,,Clinical;Marketing;Membership Experience,1
+2026-W51,PathAI,greenhouse,16,0,3,0.5625,0,,Engineering;Machine Learning;AI Product,1
+2026-W51,Payoneer,greenhouse,100,19,14,0.04,0.08,228500,Business Applications;GTM APAC;GTM EMEA,15
+2026-W51,Peloton,greenhouse,53,13,10,0,0.7925,7161700,Hardware;Product Development;Sales,4
+2026-W51,Pendo,greenhouse,21,3,1,0.0476,0,,Engineering;Customer Engineering;Brand Marketing,5
+2026-W51,Pie Insurance,greenhouse,21,0,2,0,1,107500,Claims;Premium Audit;Business Development,1
+2026-W51,Pigment,lever,118,3,7,0.2458,0.3051,169250,Business;Tech;Professional Services,9
+2026-W51,Pinterest,greenhouse,122,9,25,0.5,0.7787,242818,Consumer Engineering;Data Engineering;EPD Ads and Ads Product,6
+2026-W51,Planet,greenhouse,124,25,20,0.2177,0.9274,114100,"Infrastructure and Operations;Pre-Sales and Services;RF, Comms & Electrical Engineering",14
+2026-W51,PlanetScale,greenhouse,6,2,0,0.8333,0,,Marketing;Customer Engineering;Engineering,1
+2026-W51,project44,greenhouse,8,0,2,0.125,0,,Professional Services;Engineering;Sales,3
+2026-W51,PsiQuantum,greenhouse,96,0,5,0.0208,0.8542,39533000,3200 - Photonics Integration;3320 - System Hardware Design;4565 - SubSystem Validation,5
+2026-W51,Public,greenhouse,5,0,1,0,0,,Marketing;Business Development;Data,1
+2026-W51,Pure Storage,greenhouse,462,55,49,0.2035,0.5043,195300,Sales;Engineering;IT,24
+2026-W51,Qualtrics,greenhouse,212,8,20,0.2453,0.5802,119500,US & CAN Field Services;Public Sector Sales;MR Services,13
+2026-W51,QuintoAndar,greenhouse,86,8,10,0,0,,Engineering;Tech Platform;Post Contract B2C,5
+2026-W51,Raisin,greenhouse,29,1,5,0,0.1724,125000,Design;Communications and PR;Customer Success,3
+2026-W51,Reddit,greenhouse,172,11,22,0.6279,0.7849,228950,Sales;Ads Product & Engineering;Infrastructure,8
+2026-W51,Relativity Space,greenhouse,346,22,43,0,1,136000,Stage Manufacturing Support;Propulsion Engineering;Reliability Support,1
+2026-W51,Rent the Runway,greenhouse,25,4,2,0,0,,Operations;Product;People,2
+2026-W51,Rigetti,lever,12,1,2,0,0.9167,207500,Fabrication;Systems & Services;QPU,1
+2026-W51,Riot Games,greenhouse,189,16,20,0,0,,CN Game Studio;League Studio;Riot Discovery Studio,10
+2026-W51,Ripple,greenhouse,93,5,10,0,0.5806,200250,Engineering;Finance;Service & Delivery,9
+2026-W51,Riskified,greenhouse,48,3,8,0,0,,Sales;Development;Research,7
+2026-W51,Ro,lever,52,0,2,0.1346,0.0192,,Engineering;Pharmacy;Operations,1
+2026-W51,Robinhood,greenhouse,217,49,18,0,0.8249,151182,[INACTIVE] Talent Acquisition;Customer Care;Brokerage Engineering,7
+2026-W51,Roblox,greenhouse,257,18,21,0.0078,0.9183,274660,Software Engineering;Early Career FT - Engineering;Safety Operations (Non-Tech),5
+2026-W51,Rocket Lab,greenhouse,576,85,65,0,0.7222,33020000,4015 USA Space Systems;4751 Space Systems Software;5552 RMC - Manufacturing,4
+2026-W51,Roku,greenhouse,92,6,2,0,0,,001- PIPELINE;224 - Search & Recommendations;225 - Advertising Engineering,8
+2026-W51,Roofstock,greenhouse,13,4,2,0,0,,Property Services;Asset Management;Central Operations,1
+2026-W51,Rover,lever,12,1,1,0,0,,People;Marketing;Engineering,2
+2026-W51,Rubrik,greenhouse,239,37,28,0.113,0.3013,190950,Sales;Sales Engineering;Engineering,17
+2026-W51,Salesloft,greenhouse,20,3,1,0.45,0.5,121500,IT/Security;Commercial;Engineering,4
+2026-W51,Samsara,greenhouse,315,26,15,0.8794,0.8413,170138,Customer Success;US Mid Market AE2;Sales Engineering,9
+2026-W51,Sana Benefits,lever,10,0,0,1,1,58910,Operations;Sales;Sana Care,1
+2026-W51,Scale AI,greenhouse,151,2,16,0,0.6887,228600,Public Sector;Public Sector Engineering;GPS Engineering,7
+2026-W51,Science 37,greenhouse,63,3,2,0.0476,0,,Nursing Solutions Group;Clinical Operations;Commercial Team,1
+2026-W51,Scopely,greenhouse,158,10,9,0.2342,0.2405,44115500,Live Games Portfolio;Scopely Explore;Slate Portfolio,9
+2026-W51,SeatGeek,greenhouse,34,0,2,0.4412,0,,Software Engineering;Supply;Legal,2
+2026-W51,Shield AI,lever,0,0,0,,,,,0
+2026-W51,Showpad,greenhouse,23,2,3,0,0,,GTM;Marketing;Customer Success,6
+2026-W51,Sigma Computing,greenhouse,74,7,3,0.0541,0,,Engineering;Sales;Customer Success,4
+2026-W51,Similarweb,greenhouse,42,5,6,0,0,,GTM;R&D;Finance,7
+2026-W51,SimpliSafe,greenhouse,0,0,44,,,,,0
+2026-W51,SingleStore,greenhouse,36,1,2,0,0,,Americas Enterpr and Comm Sales;Engineering;Engine,4
+2026-W51,Smartsheet,greenhouse,76,3,9,0.2368,0.3816,44037500,Engineering - Developers;Customer Success;Platform,7
+2026-W51,Snorkel AI,greenhouse,41,4,3,0.2927,0.7805,260000,316 - Research;312 - Engineering;534 - People,1
+2026-W51,SoFi,greenhouse,72,16,5,0,0,,Infrastructure;Data and AI Enablement;Information Security,1
+2026-W51,Solaris,greenhouse,15,4,2,0,0.8667,104319,Technology;Financial Risk Management;Internal Audit,1
+2026-W51,Sonatype,lever,18,5,1,0.5,0,,Engineering R&D;Customer Success - Direct;Sales - International,5
+2026-W51,SpaceX,greenhouse,3616,305,147,0.0044,0,,Starlink Enterprise Sales & Account Management;Starlink Field Sales;Security Engineering,3
+2026-W51,Spotify,lever,0,0,0,,,,,0
+2026-W51,Sprout Social,greenhouse,21,2,6,0.7143,0,,Sales;Engineering;Finance,5
+2026-W51,Squarespace,greenhouse,27,9,6,0.037,0,,Engineering;Brand;Finance,2
+2026-W51,Stability AI,greenhouse,5,0,0,0.2,0,,Technical;GTM;Research,1
+2026-W51,Staffbase,greenhouse,27,6,6,0.1852,0,,Engineering;Account Executives;Implementation Consulting,6
+2026-W51,Starburst,greenhouse,31,3,3,0,0.7419,170000,Engineering;Enterprise Sales;Presales,4
+2026-W51,StarTree,greenhouse,3,0,0,0.6667,0,,Engineering;Tech Support,2
+2026-W51,StockX,greenhouse,13,2,6,0.0769,0,,"Operations, Supply Chain & Verification Centers;Engineering & Technology;Finance",2
+2026-W51,Stone,greenhouse,209,25,16,0,0,,Comercial;Logística;Engenharia & Tecnologia,1
+2026-W51,StreamNative,greenhouse,2,0,0,1,1,,Sales,0
+2026-W51,Stripe,greenhouse,728,55,63,0.1552,0,,1185 Account Executives (EMEA);1195 Account Executives (APAC);5112 General University,22
+2026-W51,Sumo Logic,greenhouse,27,3,5,0.1852,0,,Customer Success;Product Management;Software Engineering,5
+2026-W51,SumUp,greenhouse,317,22,39,0.0032,0,,Field Sales;Engineering;Finance,19
+2026-W51,Sweetgreen,greenhouse,59,6,9,0,0.8983,77000,Operations;16th + Pearl;Folsom + Main,1
+2026-W51,Swile,lever,23,3,0,0.1739,0,,Innovation;Finance;BUSINESS,2
+2026-W51,Sword Health,greenhouse,19,1,4,0.9474,0.8421,75592,Treatment;Employer Sales;Commercial Ops,4
+2026-W51,Synthego,lever,5,0,2,0,1,119500,Operations;Commercial,1
+2026-W51,Taboola,greenhouse,25,2,2,0,0.16,,Advertising Account Management;Advertising Sales;Finance,8
+2026-W51,Tailscale,greenhouse,97,14,19,0.8557,0.9897,177250,Sales;Engineering;Product,4
+2026-W51,Tala,lever,8,0,0,0.75,0,,Technology;Product;Risk Management,3
+2026-W51,Talkspace,greenhouse,24,5,1,0.9167,0,,Network & Clinical Quality;Technology;G&A,1
+2026-W51,Tanium,greenhouse,72,9,6,0.2917,0,,Engineering - Shared Services;Development Sales;Emerging Enterprise Sales,8
+2026-W51,TaskRabbit,greenhouse,15,0,3,0.0667,0,,Engineering;Data;Customer Operations,2
+2026-W51,Tenstorrent,greenhouse,139,6,7,0,0,,RISC V;AI Systems: Design;Experience: GTM,12
+2026-W51,Textio,greenhouse,1,0,0,0,0,,General Application,1
+2026-W51,Thrive Market,greenhouse,19,1,4,0.7895,0,,Marketing;Product Engineering;Finance,1
+2026-W51,Tide,greenhouse,89,7,7,0,0,,One Platform;UK/ Europe Region;One Platform - PCS Sales,8
+2026-W51,Tinybird,lever,1,0,0,1,0,,Company,1
+2026-W51,Toast,greenhouse,314,64,55,0.2293,0.8185,150000,Sales : Retail Sales AEs;Sales : Upsell Sales AEs;Sales : SMB Field Sales AEs,7
+2026-W51,Together AI,greenhouse,81,4,2,0.0247,0,,Engineering;Customer Success;Marketing,4
+2026-W51,Toptal,lever,17,0,5,1,0,,Customer;Services;AI Services,4
+2026-W51,Transmit Security,greenhouse,12,1,0,0.0833,0,,Engineering;Customer Experience;Finance,4
+2026-W51,Treasury Prime,greenhouse,2,0,0,0,1,,Engineering;People,1
+2026-W51,Tripadvisor,greenhouse,25,2,0,0,0,,Data Science and Analytics;Engineering & Technology;Customer Service,4
+2026-W51,Turing,greenhouse,30,7,7,0.0333,0,,Enterprise AI;Frontier AI;Sales,3
+2026-W51,Twilio,greenhouse,108,24,18,0.9815,0,,Engineering;Sales;Customer Support,13
+2026-W51,Twist Bioscience,greenhouse,69,7,4,0.2029,0.4928,141250,"Operations & Manufacturing;Sales, Marketing & Customer Support;Research & Development",2
+2026-W51,Twitch,greenhouse,46,6,3,0,0.9565,151600,Community Growth;Marketing;Finance,1
+2026-W51,Typeform,greenhouse,6,0,0,1,0.3333,,Field;Information Technology;Marketing,3
+2026-W51,Uber Freight,greenhouse,90,9,16,0,0,,Transportation Management;Brokerage;Intermodal,5
+2026-W51,Upstart,greenhouse,56,3,15,0.9464,0.9821,193300,Engineering Department;Finance & Capital Markets Department;Machine Learning Department,1
+2026-W51,Upwork,greenhouse,5,2,0,0.6,0.6,,Business Development & Operations;Finance & Accounting;Legal,2
+2026-W51,Veeva Systems,lever,860,11,24,0.8163,0,,Professional Services;Product Management & Alliances;Sales,25
+2026-W51,Vercel,greenhouse,81,6,2,0.0864,0,,Account Executive;Engineering;Security R&D,5
+2026-W51,Veriff,greenhouse,6,0,3,0.6667,0,,Sales - North America;Product;Product Marketing,2
+2026-W51,Verkada,greenhouse,361,19,8,0.0028,0.8116,190000,Solutions Engineering;Cameras;International,19
+2026-W51,Vestiaire Collective,lever,14,2,3,0.0714,0,,Tech;Commercial;Operations,5
+2026-W51,Via,greenhouse,183,12,9,0.0328,0,,Engineering;Field Operations;Operations,8
+2026-W51,Vonage,greenhouse,23,2,11,0.3043,0.2174,139102,Direct Sales;Apps BU Engineering;API Sales Development,5
+2026-W51,VTEX,greenhouse,32,9,2,0,0,,Sales;Engineering;Growth,7
+2026-W51,WalkMe,lever,37,3,2,0.0541,0.0811,,Sales;Customer Success Group;R&D,11
+2026-W51,Wallapop,greenhouse,7,1,0,0,0,,Product;Operations;Engineering,1
+2026-W51,Wasabi,greenhouse,10,1,0,0,0,,Sales;Customer Support;Finance,4
+2026-W51,Waymo,greenhouse,310,11,22,0.0129,0.8935,219000,Pipeline (N/A);GPS Offices/Labs/Mfg (69Z);CSI (7LV),10
+2026-W51,Wealthfront,lever,12,0,1,0.5833,0,,Engineering;Home Lending;Design,1
+2026-W51,Weee!,greenhouse,15,0,0,0,0,,Warehouse Management;Local Marketplace;FC Worker,1
+2026-W51,Wellhub,greenhouse,69,12,17,0.4058,0.1014,97500,Technology and Product;Client Sales;Marketing,14
+2026-W51,Wikimedia Foundation,greenhouse,17,4,2,1,0,,Product & Technology;Advancement;Communications,0
+2026-W51,Wiz,greenhouse,82,7,6,0.3902,0.2195,175000,Field Sales;Threat & AI Research;Product Security,15
+2026-W51,Wolt,greenhouse,185,25,41,0.0108,0.3135,4950,Order Fulfillment;Country Support;Merchant acquisition SMB,25
+2026-W51,Xepelin,lever,14,0,0,0,0,,Go-to-Market (GTM);Data & AI;Revenue,2
+2026-W51,Yext,greenhouse,27,2,8,0.037,0.4444,226000,(18) Technology;(20) Services;(33) Audit,4
+2026-W51,Yotpo,greenhouse,7,3,2,0,0,,R&D;Human Resources;Customer Success,3
+2026-W51,Yugabyte,greenhouse,21,2,1,0.381,0,,Sales & Marketing;Technology;G&A,2
+2026-W51,Zeta,lever,30,2,4,0.1,0,,Production Operations;People Corp;Risk & Compliance,2
+2026-W51,ZipRecruiter,greenhouse,39,2,10,0.5897,0,,710 Tech;610 Product;415 Enterprise Sales,1
+2026-W51,Zocdoc,greenhouse,61,5,7,0.1803,0.7541,210000,Technology;Sales & Customer Success;Marketing,2
+2026-W51,Zola,greenhouse,1,0,1,0,0,,Tech,1
+2026-W51,ZoomInfo,greenhouse,80,11,13,0.2125,0.4,162023,820 R&G - Account Managers;801 Client Services - Support;816 New Sales - Account Executives,4
+2026-W51,Zoox,lever,277,25,14,0,0.9025,219000,Software;Vehicle Development;Fleet Operations,3
+2026-W51,Zopa,lever,31,4,4,0.0323,0,,Engineering;Customer Operations;Fraud & Financial Crime,1
+2026-W51,Zscaler,greenhouse,334,33,49,0.3204,0.4581,182750,Zero Trust Exchange;EMEA Field Sales;APJ Field Sales,24
+2026-W51,Zuora,greenhouse,42,2,7,0.1667,0.5238,206000,Engineering & TechOps;Customer Success;Marketing,8

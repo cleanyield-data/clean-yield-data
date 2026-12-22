@@ -1,8 +1,8 @@
 {
-  "week": "2026-W50",
-  "snapshot": "2026-12-16",
+  "week": "2026-W51",
+  "snapshot": "2026-12-22",
   "panel": 359,
-  "ok": 349,
+  "ok": 348,
   "failed": [
     {
       "company": "Abnormal Security",
@@ -47,6 +47,12 @@
       "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/quip/jobs?content=true&pay_transparency=true"
     },
     {
+      "company": "Speechmatics",
+      "ats": "greenhouse",
+      "token": "speechmatics",
+      "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/speechmatics/jobs?content=true&pay_transparency=true"
+    },
+    {
       "company": "TrueLayer",
       "ats": "greenhouse",
       "token": "truelayer",
@@ -66,5 +72,5 @@
     }
   ],
   "hasBaseline": true,
-  "openJobs": 35253
+  "openJobs": 35039
 }
