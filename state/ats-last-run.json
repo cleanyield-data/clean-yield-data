@@ -1,8 +1,8 @@
 {
-  "week": "2026-W51",
-  "snapshot": "2026-12-22",
+  "week": "2026-W52",
+  "snapshot": "2026-12-29",
   "panel": 359,
-  "ok": 348,
+  "ok": 345,
   "failed": [
     {
       "company": "Abnormal Security",
@@ -23,6 +23,12 @@
       "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/classpass/jobs?content=true&pay_transparency=true"
     },
     {
+      "company": "Coursera",
+      "ats": "greenhouse",
+      "token": "coursera",
+      "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/coursera/jobs?content=true&pay_transparency=true"
+    },
+    {
       "company": "Cribl",
       "ats": "greenhouse",
       "token": "cribl",
@@ -41,6 +47,12 @@
       "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/mindbody/jobs?content=true&pay_transparency=true"
     },
     {
+      "company": "PandaDoc",
+      "ats": "greenhouse",
+      "token": "pandadoc",
+      "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/pandadoc/jobs?content=true&pay_transparency=true"
+    },
+    {
       "company": "Quip",
       "ats": "greenhouse",
       "token": "quip",
@@ -51,6 +63,12 @@
       "ats": "greenhouse",
       "token": "speechmatics",
       "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/speechmatics/jobs?content=true&pay_transparency=true"
+    },
+    {
+      "company": "Treasury Prime",
+      "ats": "greenhouse",
+      "token": "treasuryprime",
+      "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/treasuryprime/jobs?content=true&pay_transparency=true"
     },
     {
       "company": "TrueLayer",
@@ -72,5 +90,5 @@
     }
   ],
   "hasBaseline": true,
-  "openJobs": 35039
+  "openJobs": 34725
 }
